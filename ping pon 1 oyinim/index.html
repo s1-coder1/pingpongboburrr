@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ping Pong Ultimate</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="media.css">
+</head>
+<body>
+
+<div id="startScreen">
+  <h1>🏓 Ping Pong Ultimate From Boburbek</h1>
+  <button onclick="startGame()">START</button>
+</div>
+
+<div id="ui">
+  <h2>🏓 Ping Pong Ultimate From Boburbek</h2>
+
+  <select id="difficulty">
+    <option value="2">Лёгкий</option>
+    <option value="4" selected>Средний</option>
+    <option value="6">Сложный</option>
+  </select>
+
+  <select id="skin">
+    <option value="neon">Neon</option>
+    <option value="retro">Retro</option>
+    <option value="classic">Classic</option>
+  </select>
+
+  <div class="buttons">
+    <button onclick="pauseGame()">⏸ Pause</button>
+    <button onclick="restartGame()">🔄 Restart</button>
+    <button onclick="fullscreen()">📱 Fullscreen</button>
+  </div>
+
+  <div id="score">0 : 0</div>
+  <div id="stats"></div>
+  <div id="winner"></div>
+
+  <canvas id="game" width="800" height="400"></canvas>
+
+  <div id="mobile-controls">
+    <button ontouchstart="mobileMove(-1)">▲</button>
+    <button ontouchstart="mobileMove(1)">▼</button>
+  </div>
+</div>
+
+<audio id="hit" src="sounds/hit.mp3"></audio>
+<audio id="goal" src="sounds/goal.mp3"></audio>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  background: radial-gradient(circle, #0f2027, #203a43, #2c5364);
+  font-family: Arial, sans-serif;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#ui {
+  text-align: center;
+}
+
+canvas {
+  background: black;
+  border-radius: 14px;
+  box-shadow: 0 0 25px #00f2ff;
+  max-width: 100%;
+}
+
+button, select {
+  padding: 8px 12px;
+  margin: 4px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+button {
+  background: #00f2ff;
+}
+
+#score {
+  font-size: 26px;
+  margin: 6px;
+}
+
+#winner {
+  font-size: 28px;
+  color: #00ff99;
+  display: none;
+}
+
+#startScreen {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.9);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
